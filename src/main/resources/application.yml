@@ -2,11 +2,12 @@ spring:
   application:
     name: chatbot-backend
   ai:
-    googleai:
-      api-key: ${GOOGLE_AI_API_KEY}
-      chat:
-        options:
-          model: gemma-4-31b-it
+    google:
+      genai:
+        api-key: ${GOOGLE_AI_API_KEY}
+        chat:
+          options:
+            model: gemma-4-31b-it
 
 server:
-  port: 8080
+  port: ${PORT:8080}
